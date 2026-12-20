@@ -1,7 +1,8 @@
-#include<iostream>
-#include<vector>
+#include <iostream>
+#include <algorithm>
+#include <vector>
 using namespace std;
-
+ 
 // Definition of the Node class representing a node in the binary tree
 class Node {
 public:
