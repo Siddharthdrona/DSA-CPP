@@ -36,13 +36,13 @@ void levelOrder(Node* root) {
     queue<Node*> q;
 
     q.push(root);
-    q.push(NULL);
+    // q.push(NULL);
 
     while(q.size() > 0) {
         Node* curr = q.front();
         q.pop();
 
-        if(curr == NULL) {
+         if(curr == NULL) {
             if(!q.empty()) {
                 cout << endl;
                 q.push(NULL);
@@ -64,6 +64,22 @@ void levelOrder(Node* root) {
     }
     cout << endl;
 }
+
+// void levelOrder(Node* root) {
+//     queue<Node*> q;
+//     q.push(root);
+
+//     while(q.size() > 0) {
+//         Node* curr_value = q.front();
+//         q.pop();
+
+//         cout << curr_value->data << " ";
+
+//         if(curr_value->left != NULL) q.push(curr_value->left);
+//         if(curr_value->right != NULL) q.push(curr_value->right);
+//     }
+// }
+
 
 int main() {
     // vector<int> preorder = {3, 9, -1, -1, 20, 15, -1, -1, 7, -1, -1};
