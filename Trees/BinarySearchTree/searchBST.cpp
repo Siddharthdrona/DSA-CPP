@@ -57,9 +57,9 @@ bool search(Node* root, int key) {
   }
 
   if(root->data > key) {
-    search(root->left, key);
+    return search(root->left, key);
   } else {
-    search(root->right, key);
+    return search(root->right, key);
   }
 
 }
