@@ -47,7 +47,7 @@ void inorder(Node* root) {
   inorder(root->right);
 }
 
-bool search(Node* root, int key) {
+bool search(Node* root, int key)  {  // O(Height)
   if(root == NULL) {
     return false;
   }
